@@ -13,3 +13,7 @@ start "" "C:\Users\%USERNAME%\AppData\Local\Programs\Microsoft VS Code\Code.exe"
 
 echo All processes started successfully!
 exit
+
+
+
+welcome
